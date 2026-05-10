@@ -18,6 +18,18 @@ export default function Navbar() {
           </a>
         </li>
 
+         <li>
+          <a href="#Resume" className="hover:text-gray-500">
+            Resume
+          </a>
+        </li>
+
+         <li>
+          <a href="#Skills" className="hover:text-gray-500">
+            Skills
+          </a>
+        </li>
+
         <li>
           <a href="#contact" className="hover:text-gray-500">
             Contact
