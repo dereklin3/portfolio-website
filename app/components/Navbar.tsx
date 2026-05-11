@@ -7,31 +7,31 @@ export default function Navbar() {
 
       <ul className="flex gap-6 text-sm font-medium">
         <li>
-          <a href="#about" className="hover:text-gray-500">
+          <a href="#about" className="hover:text-black-500">
             About
           </a>
         </li>
 
         <li>
-          <a href="#projects" className="hover:text-gray-500">
+          <a href="#projects" className="hover:text-black-500">
             Projects
           </a>
         </li>
 
          <li>
-          <a href="#Resume" className="hover:text-gray-500">
+          <a href="#Resume" className="hover:text-black-500">
             Resume
           </a>
         </li>
 
          <li>
-          <a href="#Skills" className="hover:text-gray-500">
+          <a href="#Skills" className="hover:text-black-500">
             Skills
           </a>
         </li>
 
         <li>
-          <a href="#contact" className="hover:text-gray-500">
+          <a href="#contact" className="hover:text-black-500">
             Contact
           </a>
         </li>
